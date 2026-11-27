@@ -713,7 +713,6 @@
   <block id="c7f5c1a75acc58c6f004efc0ce1eba09" category="list-text">*Allegato (facoltativo)*: carica fino a cinque allegati, uno alla volta.</block>
   <block id="bfa80e7aaad6da353b431bff3a0e12d6" category="paragraph">Gli allegati sono limitati a 25 MB per file. Sono supportate le seguenti estensioni di file: txt, log, pdf, jpg/jpeg, rtf, doc/docx, xls/xlsx e csv.</block>
   <block id="baaf0e61add7d12cf8d12e023d5aef18" category="inline-image-macro">Uno screenshot del modulo "Crea un caso" che ti consente di creare un caso con il supporto tecnico NetApp.</block>
-  <block id="b0c6c3ee60a29925d3f09cd609b79483" category="paragraph"><block ref="b0c6c3ee60a29925d3f09cd609b79483" category="inline-image-macro-rx" type="image"></block></block>
   <block id="bd965e38a0c9cf27aa1bde099308e23f" category="paragraph-title">Dopo aver finito</block>
   <block id="18f487556417bb6d9721a7005ae097c9" category="paragraph">Si aprirà una finestra pop-up con il numero della tua richiesta di supporto. Uno specialista del supporto NetApp esaminerà la tua richiesta e ti ricontatterà presto.</block>
   <block id="0ff9b4b8684b9e03c9c1e1320935eae3" category="paragraph">Per visualizzare la cronologia delle tue richieste di supporto, puoi selezionare *Impostazioni &gt; Cronologia* e cercare le azioni denominate "create support case". Un pulsante all'estrema destra ti permette di espandere l'azione per vedere i dettagli.</block>
@@ -741,21 +740,15 @@
   <block id="1d39d3ab518e1e3f16cbafb2a56e1fd9" category="list-text">Nella sezione *Casi dell'organizzazione*, seleziona *Visualizza* per visualizzare tutti i casi associati alla tua azienda.</block>
   <block id="059e856250b59be3069246887b74a23c" category="list-text">Modifica l'intervallo di date scegliendo un intervallo di date preciso oppure un intervallo di tempo diverso.</block>
   <block id="dfb3764bce2548df4e06357403f9c7d0" category="inline-image-macro">Uno screenshot dell'opzione sopra la tabella nella pagina di gestione dei casi che ti permette di scegliere un intervallo di date preciso oppure gli ultimi 7 giorni, 30 giorni o 3 mesi.</block>
-  <block id="4f7062c5c309a833cf46e4a1a5a5d366" category="paragraph"><block ref="4f7062c5c309a833cf46e4a1a5a5d366" category="inline-image-macro-rx" type="image"></block></block>
   <block id="a1bb576be9e5a356290f231efb51b3f5" category="list-text">Filtra il contenuto delle colonne.</block>
   <block id="3753f10a59e21f58b30e3e67d416453e" category="inline-image-macro">Uno screenshot dell'opzione di filtro nella colonna Stato che ti permette di filtrare i casi che corrispondono a uno stato specifico, come Attivo o Chiuso.</block>
-  <block id="8f624dee500d9670a27c4404084a7a62" category="paragraph"><block ref="8f624dee500d9670a27c4404084a7a62" category="inline-image-macro-rx" type="image"></block></block>
   <block id="1c6ea5ef583389e18e7d7bda70beaa71" category="inline-image-macro">L'icona più che appare nella tabella</block>
-  <block id="002f1c0a8cf4a68b888010ddef3a7f7e" category="list-text">Modifica le colonne visualizzate nella tabella selezionando <block ref="e55ec8dc42ae68d9326c51261c8a5f4f" category="inline-image-macro-rx" type="image"></block> e scegliendo le colonne che desideri visualizzare.</block>
   <block id="370b44009f1b82d0b6b178bb80cc62fa" category="inline-image-macro">Uno screenshot che mostra le colonne che puoi visualizzare nella tabella.</block>
-  <block id="72c5c65442a2c44e7f2546b8b4c957df" category="paragraph"><block ref="72c5c65442a2c44e7f2546b8b4c957df" category="inline-image-macro-rx" type="image"></block></block>
   <block id="ad0ae9ea1f2e8d973a9a0f6bb169f494" category="inline-image-macro">Un'icona con tre puntini che appare nell'ultima colonna della tabella</block>
-  <block id="000a1376035909240f559b8ab724030c" category="list-text">Gestisci un caso esistente selezionando <block ref="54181d1b918b28e5f92545f8b3b4a30c" category="inline-image-macro-rx" type="image"></block> e selezionando una delle opzioni disponibili:</block>
   <block id="6d9dd74e7709ef802d299966f7898f6b" category="list-text">*Visualizza caso*: Visualizza tutti i dettagli relativi a un caso specifico.</block>
   <block id="8e6b52a532a4fbbfc98dca3ebfa5f1e6" category="list-text">*Aggiorna le note del caso*: Fornisci ulteriori dettagli sul tuo problema oppure seleziona *Carica file* per allegare fino a un massimo di cinque file.</block>
   <block id="bb6d5d351525342dd6b3cf4d15b6f298" category="list-text">*Chiudi caso*: Fornisci i dettagli sul motivo per cui stai chiudendo il caso e seleziona *Chiudi caso*.</block>
   <block id="e93217b2f709a398ce3c0fb753beb05f" category="inline-image-macro">Uno screenshot che mostra le azioni che puoi eseguire dopo aver selezionato il menu nell'ultima colonna della tabella.</block>
-  <block id="6f7cf78e14aa346236a87d9541221fb2" category="paragraph"><block ref="6f7cf78e14aa346236a87d9541221fb2" category="inline-image-macro-rx" type="image"></block></block>
   <block id="697e181c992fd61808824540e4ba16b1" category="summary">NetApp Workload Factory utilizza i limiti di autorizzazione dei collegamenti Lambda per definire l'accesso IAM necessario per l'esecuzione di Lambda e l'invocazione di Workload Factory. Queste autorizzazioni sono facoltative ma necessarie per le operazioni native di ONTAP.</block>
   <block id="d7bd95cad1bccdf0a47d579915962720" category="doc">Autorizzazioni IAM del collegamento Lambda per NetApp Workload Factory</block>
   <block id="e385699fc5ad8aa115f586c834926c7c" category="paragraph">NetApp Workload Factory utilizza i limiti di autorizzazione del collegamento Lambda per definire l'accesso IAM necessario per l'esecuzione di Lambda e l'invocazione di Workload Factory. Queste autorizzazioni sono facoltative, ma sono necessarie per le operazioni native di ONTAP. Quando configuri il supporto per Secrets Manager, il collegamento recupera le credenziali ONTAP direttamente dal tuo AWS Secrets Manager in fase di esecuzione e la password transita solo all'interno della tua VPC, da Secrets Manager alla funzione Lambda e poi all'endpoint ONTAP.</block>
@@ -1116,7 +1109,6 @@
   <block id="cfc5506589d5a4d055e721267d5f0732" category="list-text">Per confermare che la procedura di registrazione sia andata a buon fine, seleziona l'icona Guida e seleziona *Supporto*.</block>
   <block id="8add4eb0d3f6ce61d374f3df3ee4eadf" category="paragraph">La pagina *Risorse* dovrebbe mostrare che il tuo account è registrato per il supporto.</block>
   <block id="10c56875db7a47f791d653e5d5bff0e9" category="inline-image-macro">Uno screenshot che mostra il numero di serie dell'account, una casella di controllo verde e la scritta "Registrato per il supporto".</block>
-  <block id="fa7897454f637026faa3e00ccbfec239" category="paragraph"><block ref="fa7897454f637026faa3e00ccbfec239" category="inline-image-macro-rx" type="image"></block></block>
   <block id="9094354ffd09e4644caa0010edc66d24" category="paragraph">Tieni presente che gli altri utenti della NetApp Console non visualizzeranno lo stesso stato di registrazione al supporto se non hanno associato un account del NetApp Support Site al proprio login della NetApp Console. Tuttavia, ciò non significa che il tuo account NetApp non sia registrato per il supporto. Finché almeno un utente dell'account ha seguito questi passaggi, il tuo account è registrato.</block>
   <block id="1ff5aefce774ec72a211f2b3bb10b950" category="section-title">Cliente esistente ma senza account NSS</block>
   <block id="a8f62b208e5177a219f0b0d4ce88e0a9" category="paragraph">Se sei già un cliente NetApp con licenze e numeri di serie esistenti ma _non_ hai un account NSS, devi creare un account NSS e associarlo al tuo login della NetApp Console.</block>
@@ -1129,7 +1121,6 @@
   <block id="c20c107d0d4eef6351660f3590324232" category="paragraph">Se sei nuovo su NetApp e non hai un account NSS, segui ogni passaggio qui sotto.</block>
   <block id="f5d7029ed18f998c0a9d780b2554e538" category="list-text">Trova il numero di serie del tuo ID account nella pagina Risorse di supporto.</block>
   <block id="b50f0a46135bcb7083b1f2f82032fc26" category="inline-image-macro">Uno screenshot del menu Help in cui Support è la prima opzione elencata</block>
-  <block id="55adf589d087b17fca134b34f65498ed" category="paragraph"><block ref="55adf589d087b17fca134b34f65498ed" category="inline-image-macro-rx" type="image"></block></block>
   <block id="dd50e314c18933734174c1156dd9237f" category="inline-link">Sito di registrazione al supporto di NetApp</block>
   <block id="78f94e749b89d69dcbf3baff21ccb958" category="list-text">Vai su <block ref="e1c4be66250fd76d5c52bfe2cb7daee2" category="inline-link-rx"></block> e seleziona *Non sono un cliente NetApp registrato*.</block>
   <block id="d4f633ef130727b2776fa7f45024ca7d" category="list-text">Compila i campi obbligatori (quelli con un asterisco rosso).</block>
@@ -1215,4 +1206,13 @@
   <block id="a3a6979c264d714e00c70c8cf88cc14b" category="sidebar">ciclo di vita del collegamento Lambda</block>
   <block id="30d965eef5ba25c6b9998ae38270b43e" category="sidebar">Note legali</block>
   <block id="e48f7b50b793847bd7a92cb2216e1751" category="list-text">template CloudFormation/Terraform, descrittori di configurazione ben strutturati e report compressi</block>
+  <block id="6a01d74a3f012349cadafc7f0c97c86d" category="paragraph"><block ref="6a01d74a3f012349cadafc7f0c97c86d" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="6ad4ae3a62c11eaba515c9696b34ded0" category="paragraph"><block ref="6ad4ae3a62c11eaba515c9696b34ded0" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="2ac657f93a04d54466e8963848cea900" category="paragraph"><block ref="2ac657f93a04d54466e8963848cea900" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="e461a14ef18284f75a2b6063d614da64" category="list-text">Modifica le colonne visualizzate nella tabella selezionando <block ref="561341289de713dd5ea2cd49d1743cab" category="inline-image-macro-rx" type="image"></block> e scegliendo le colonne che desideri visualizzare.</block>
+  <block id="120d129dd0543570cd3b7bea4c5da65b" category="paragraph"><block ref="120d129dd0543570cd3b7bea4c5da65b" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="cb70a108f4a6413201209cb4b6024938" category="list-text">Gestisci un caso esistente selezionando <block ref="babe7781192bcd33c63a8532a0937e8b" category="inline-image-macro-rx" type="image"></block> e selezionando una delle opzioni disponibili:</block>
+  <block id="6278374dd69ba277d86d94a2ccc3a54a" category="paragraph"><block ref="6278374dd69ba277d86d94a2ccc3a54a" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="3c460367238bec35c329060785031e2f" category="paragraph"><block ref="3c460367238bec35c329060785031e2f" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="9c0825883c050c64e9b59af470120939" category="paragraph"><block ref="9c0825883c050c64e9b59af470120939" category="inline-image-macro-rx" type="image"></block></block>
 </blocks>

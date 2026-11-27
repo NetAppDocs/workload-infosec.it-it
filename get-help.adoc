@@ -7,7 +7,7 @@ summary: 'NetApp offre supporto per Workload Factory e i suoi servizi cloud in d
 = Ottieni assistenza per FSx for ONTAP per NetApp Workload Factory
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/workload-family/media/
 
 
 [role="lead"]
@@ -81,7 +81,7 @@ Gli allegati sono limitati a 25 MB per file. Sono supportate le seguenti estensi
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-create-case.png["Uno screenshot del modulo \"Crea un caso\" che ti consente di creare un caso con il supporto tecnico NetApp."]
+image:screenshot-create-case.png["Uno screenshot del modulo \"Crea un caso\" che ti consente di creare un caso con il supporto tecnico NetApp."]
 
 
 
@@ -141,19 +141,19 @@ La pagina *Gestione dei casi* mostra i casi aperti relativi all'account NSS asso
 ** Nella sezione *Casi dell'organizzazione*, seleziona *Visualizza* per visualizzare tutti i casi associati alla tua azienda.
 ** Modifica l'intervallo di date scegliendo un intervallo di date preciso oppure un intervallo di tempo diverso.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-date-range.png["Uno screenshot dell'opzione sopra la tabella nella pagina di gestione dei casi che ti permette di scegliere un intervallo di date preciso oppure gli ultimi 7 giorni, 30 giorni o 3 mesi."]
+image:screenshot-case-management-date-range.png["Uno screenshot dell'opzione sopra la tabella nella pagina di gestione dei casi che ti permette di scegliere un intervallo di date preciso oppure gli ultimi 7 giorni, 30 giorni o 3 mesi."]
 
 ** Filtra il contenuto delle colonne.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-filter.png["Uno screenshot dell'opzione di filtro nella colonna Stato che ti permette di filtrare i casi che corrispondono a uno stato specifico, come Attivo o Chiuso."]
+image:screenshot-case-management-filter.png["Uno screenshot dell'opzione di filtro nella colonna Stato che ti permette di filtrare i casi che corrispondono a uno stato specifico, come Attivo o Chiuso."]
 
-** Modifica le colonne visualizzate nella tabella selezionando image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/icon-table-columns.png["L'icona più che appare nella tabella"] e scegliendo le colonne che desideri visualizzare.
+** Modifica le colonne visualizzate nella tabella selezionando image:icon-table-columns.png["L'icona più che appare nella tabella"] e scegliendo le colonne che desideri visualizzare.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-columns.png["Uno screenshot che mostra le colonne che puoi visualizzare nella tabella."]
+image:screenshot-case-management-columns.png["Uno screenshot che mostra le colonne che puoi visualizzare nella tabella."]
 
 
 
-. Gestisci un caso esistente selezionando image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/icon-table-action.png["Un'icona con tre puntini che appare nell'ultima colonna della tabella"] e selezionando una delle opzioni disponibili:
+. Gestisci un caso esistente selezionando image:icon-table-action.png["Un'icona con tre puntini che appare nell'ultima colonna della tabella"] e selezionando una delle opzioni disponibili:
 +
 ** *Visualizza caso*: Visualizza tutti i dettagli relativi a un caso specifico.
 ** *Aggiorna le note del caso*: Fornisci ulteriori dettagli sul tuo problema oppure seleziona *Carica file* per allegare fino a un massimo di cinque file.
@@ -164,6 +164,6 @@ Gli allegati sono limitati a 25 MB per file. Sono supportate le seguenti estensi
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-actions.png["Uno screenshot che mostra le azioni che puoi eseguire dopo aver selezionato il menu nell'ultima colonna della tabella."]
+image:screenshot-case-management-actions.png["Uno screenshot che mostra le azioni che puoi eseguire dopo aver selezionato il menu nell'ultima colonna della tabella."]
 
 
